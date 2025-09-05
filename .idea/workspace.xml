@@ -5,14 +5,161 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="86013b85-de82-4c7c-8df1-67632c89c020" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.env.dev" beforeDir="false" afterPath="$PROJECT_DIR$/.env.dev" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OTUS/base/src/Domain/Entity/User.php" beforeDir="false" afterPath="$PROJECT_DIR$/OTUS/base/src/Domain/Entity/User.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" afterPath="$PROJECT_DIR$/composer.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" afterPath="$PROJECT_DIR$/composer.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/bundles.php" beforeDir="false" afterPath="$PROJECT_DIR$/config/bundles.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/symfony.lock" beforeDir="false" afterPath="$PROJECT_DIR$/symfony.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/assets/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/assets/styles/app.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/bin/console" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/composer.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/composer.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/bundles.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/cache.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/doctrine.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/doctrine_migrations.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/framework.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/lexik_jwt_authentication.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/routing.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/security.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/twig.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/validator.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/packages/webpack_encore.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/preload.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/routes.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/routes/framework.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/routes/security.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/config/services.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/data/Symfony course-2024-07.postman_collection.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/data/Symfony course-2024-07.postman_collection.v2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/data/Symfony course-2024-07.postman_collection.v3.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/data/Symfony course-2024-07.postman_collection.v4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docker/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docker/nginx.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/02_Setup_and_Hello_world.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/03_DI_and_services.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/04_Doctrine_ORM.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/05_Doctrine_Migrations.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/06_Doctrine_Advanced_practices.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/07_Controllers_and_Routing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/08_HttpFoundation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/09_DTO_and_Validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/10_Twig_and_Symfony_Forms.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/11_Authentication_Authorization.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/docs/12_Stateless_API.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/gemini.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240815114609.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240826193443.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240826212731.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240827091443.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240827114504.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240827130349.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240830145519.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240903100857.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240906120825.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240910145859.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240913142552.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/migrations/Version20240917142129.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/public/index.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/public/upload/image66d70422961362.10063005.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/public/upload/image66d704b4916638.10289289.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/public/upload/image66d709ed451719.88881319.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Doctrine/PostGenerateSchemaEventListener.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Doctrine/SoftDeletedFilter.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Doctrine/Types/CommunicationChannelType.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/EventListener/KernelExceptionEventListener.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/EventListener/KernelViewEventListener.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Security/ApiTokenAuthenticator.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Security/AuthService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Security/AuthUser.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Security/JwtAuthenticator.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Security/Voter/FakeUserVoter.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Security/Voter/UserVoter.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Symfony/FormatterPass.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Symfony/GreeterPass.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Application/Twig/MyTwigExtension.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/DTO/OutputDTOInterface.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Exception/AccessDeniedException.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Exception/DeprecatedException.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Exception/HttpCompliantExceptionInterface.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Exception/UnauthorizedException.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Form/PhoneUserType.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Form/UserType.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v1/Input/CreateUserDTO.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v1/Output/CreatedUserDTO.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v2/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v2/Input/CreateUserDTO.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v2/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/CreateUser/v2/Output/CreatedUserDTO.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/DeleteUser/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/DeleteUser/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/GetToken/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/GetToken/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/GetUser/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/GetUser/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/GetUsersByLogin/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/Login/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/PhoneUserForm/v1/CreateController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/PhoneUserForm/v1/EditController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/PhoneUserForm/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/RefreshToken/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/RefreshToken/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/RenderUserList/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/RenderUserList/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UpdateUserAvatarLink/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UpdateUserAvatarLink/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UpdateUserLogin/v1/Controller.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UpdateUserLogin/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UserForm/v1/CreateController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UserForm/v1/EditController.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UserForm/v1/Input/CreateUserDTO.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Controller/Web/UserForm/v1/Manager.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/EmailUser.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/EntityInterface.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/HasMetaTimestampsInterface.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/PhoneUser.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/SoftDeletableInFutureInterface.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/SoftDeletableInterface.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/Subscription.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/Tweet.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Entity/User.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Event/CreateUserEvent.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/EventSubscriber/UserEventSubscriber.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Model/CreateUserModel.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/FileService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/FormatService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/FormatServiceFactory.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/GreeterService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/MessageService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/ModelFactory.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/SubscriptionService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/TweetService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/UserBuilderService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/Service/UserService.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/ValueObject/CommunicationChannel.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/ValueObject/CommunicationChannelEnum.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Domain/ValueObject/RoleEnum.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Infrastructure/Repository/AbstractRepository.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Infrastructure/Repository/SubscriptionRepository.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Infrastructure/Repository/TweetRepository.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Infrastructure/Repository/UserRepository.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Infrastructure/Storage/LocalFileStorage.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/src/Kernel.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/symfony.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/templates/base.html.twig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/templates/layout.twig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/templates/macros.twig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/templates/phone-user.html.twig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/templates/security/login.html.twig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/templates/user-list.twig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/templates/user-table.twig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/webpack.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API/base/yarn.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OTUS/base" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -242,11 +389,22 @@
       <updated>1757003529456</updated>
       <workItem from="1757003531283" duration="3138000" />
       <workItem from="1757080679416" duration="2393000" />
-      <workItem from="1757083092958" duration="2315000" />
+      <workItem from="1757083092958" duration="2631000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
